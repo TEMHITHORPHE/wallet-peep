@@ -6,7 +6,7 @@
   "type": "module",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "build": "pnpm install ./.papi/descriptors && tsc && node dist/src/main.js",
+    "build": "tsc && node dist/src/main.js",
     "dev": "tsc & node dist/src/main.js",
     "start": "node dist/src/main.js",
     "bun:run": "bun src/main.ts",
