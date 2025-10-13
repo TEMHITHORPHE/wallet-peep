@@ -13,7 +13,7 @@
     "resolveJsonModule": true,
     "baseUrl": ".",
     "paths": {
-      "@polkadot-api/descriptors": ["./.papi/descriptors/dist"]
+      "@polkadot-api/descriptors": [".papi/descriptors/dist"]
     },
     "types": ["node"]
   },
