@@ -12,8 +12,8 @@ import { getWsProvider } from "polkadot-api/ws-provider";
 
 // we could also create a `JsonRpcProvider` from a WS connection, eg:
 const wsRpcProvider = getWsProvider([
-  "wss://sys.ibp.network/asset-hub-paseo", // IBP 1 (Polkadotjs)
   "wss://asset-hub-paseo.dotters.network", // IBP 2 (Polkadotjs)
+  "wss://sys.ibp.network/asset-hub-paseo", // IBP 1 (Polkadotjs)
   "wss://rpc.ibp.network/asset-hub-paseo", // IBP
   "wss://asset-hub-paseo-rpc.dwellir.com", // Dwellir (Polkadotjs)
 ]);
@@ -35,12 +35,17 @@ const polkadotApi = polkadotClient.getTypedApi(passetHub);
 polkadotApi.event.System.NewAccount.watch((_) => true).subscribe(event => {
   console.log("BlockInfo:", event.meta);
   console.log("New account created:", event.payload);
-
 });
 
 polkadotApi.event.Balances.Transfer.watch((_) => true).subscribe(event => {
   console.log("\nBlockInfo:", event.meta);
   console.log("Transfer event:", event.payload);
+});
+
+
+polkadotApi.event.Assets.Transferred.watch((_) => true).subscribe(event => {
+  console.log("\nBlockInfo:", event.meta);
+  console.log("[Asset Event]:", event.payload);
 });
 
 
