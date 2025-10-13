@@ -241,13 +241,13 @@ async function startListener() {
                 telegramId,
                 `🔔 Chain Alert: Paseo AssetHub! ⛓️\n` +
                 `\n` +
-                `🚨 *BALANCE TRANSFER EVENT* \n` +
+                `🚨 **Event: Balance.Transfer** \n` +
                 `\n` +
-                `💸 From: ${from}\n` +
+                `💸 From: **${from}**\n` +
                 `\n` +
-                `🎯 To: ${to}\n` +
+                `🎯 To: **${to}**\n` +
                 `\n` +
-                `💰 Amount: ${amount} (PAS)\n` +
+                `💰 Amount: **${amount}** (PAS)\n` +
                 `\n` +
                 `🗳️ Block: #${blockNumber}\n` +
                 `Stay in the loop with your wallet activity! 🔍`
