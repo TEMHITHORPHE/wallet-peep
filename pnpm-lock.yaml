@@ -12,8 +12,8 @@ importers:
         specifier: ^0.15.15
         version: 0.15.15
       '@polkadot-api/descriptors':
-        specifier: file:.papi\descriptors
-        version: file:.papi/descriptors(polkadot-api@1.20.0(rxjs@7.8.2))
+        specifier: link:.papi/descriptors
+        version: link:.papi/descriptors
       '@polkadot/util-crypto':
         specifier: ^13.5.6
         version: 13.5.6(@polkadot/util@13.5.6)
@@ -311,11 +311,6 @@ packages:
 
   '@polkadot-api/codegen@0.19.2':
     resolution: {integrity: sha512-VoYXkVD9PSNmhFm8W5peJjo+RiYnW7Iio6PxJi9XYxmm4wHqGu/xCMZfeyO3d1rBB11M+ye1sEEFQ/0kww7YjQ==}
-
-  '@polkadot-api/descriptors@file:.papi/descriptors':
-    resolution: {directory: .papi/descriptors, type: directory}
-    peerDependencies:
-      polkadot-api: '>=1.11.2'
 
   '@polkadot-api/ink-contracts@0.4.1':
     resolution: {integrity: sha512-YQT7/asfp/kl8WERYe1dY+l1U/8X0KJKHFJZ6dpwTg6HlZ89w71A1BJadRX5TbLCJExeuE12YE1nDMvo6ZUaGg==}
@@ -1810,10 +1805,6 @@ snapshots:
       '@polkadot-api/metadata-compatibility': 0.3.7
       '@polkadot-api/substrate-bindings': 0.16.4
       '@polkadot-api/utils': 0.2.0
-
-  '@polkadot-api/descriptors@file:.papi/descriptors(polkadot-api@1.20.0(rxjs@7.8.2))':
-    dependencies:
-      polkadot-api: 1.20.0(rxjs@7.8.2)
 
   '@polkadot-api/ink-contracts@0.4.1':
     dependencies:

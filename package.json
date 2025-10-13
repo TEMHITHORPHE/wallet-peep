@@ -9,6 +9,7 @@
     "build": "npm install ./.papi/descriptors && tsc && node dist/src/main.js",
     "dev": "tsc & node dist/src/main.js",
     "start": "node dist/src/main.js",
+    "bun:run": "bun src/main.ts",
     "postinstall": "echo 'Skipping papi codegen on Render build'"
   },
   "keywords": [],
@@ -16,6 +17,7 @@
   "license": "ISC",
   "dependencies": {
     "@libsql/client": "^0.15.15",
+    "@polkadot-api/descriptors": "link:.papi/descriptors",
     "@polkadot/util-crypto": "^13.5.6",
     "dotenv": "^17.2.3",
     "express": "^5.1.0",
