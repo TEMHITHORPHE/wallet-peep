@@ -15,7 +15,7 @@
     "paths": {
       "@polkadot-api/descriptors": ["./.papi/descriptors/dist"]
     },
-    "types": ["node", "express"]
+    "types": ["node"]
   },
   "include": ["src/**/*.ts", ".papi/descriptors/**/*.ts"],
   "exclude": ["node_modules", "dist"]
