@@ -14,7 +14,6 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "packageManager": "pnpm@10.9.0",
   "dependencies": {
     "@libsql/client": "^0.15.15",
     "@polkadot-api/descriptors": "file:.papi\\descriptors",
