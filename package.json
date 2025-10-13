@@ -17,7 +17,7 @@
   "license": "ISC",
   "dependencies": {
     "@libsql/client": "^0.15.15",
-    "@polkadot-api/descriptors": "file:.papi\\descriptors",
+    "@polkadot-api/descriptors": "file:.papi/descriptors",
     "@polkadot/util-crypto": "^13.5.6",
     "dotenv": "^17.2.3",
     "express": "^5.1.0",
