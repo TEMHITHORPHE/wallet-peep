@@ -11,14 +11,13 @@
     "forceConsistentCasingInFileNames": true,
     "moduleResolution": "node16",
     "resolveJsonModule": true,
-    "types": [
-      "node",
-      "express"
-    ]
+    "baseUrl": ".",
+    "ignoreDeprecations": "6.0",
+    "paths": {
+      "@polkadot-api/descriptors": ["./.papi/descriptors/src"]
+    },
+    "types": ["node", "express"]
   },
-  "include": ["src/**/*.ts"],
-  "exclude": [
-    "node_modules",
-    "dist"
-  ]
+  "include": ["src/**/*.ts", ".papi/descriptors/**/*.ts"],
+  "exclude": ["node_modules", "dist"]
 }
