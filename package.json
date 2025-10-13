@@ -1,15 +1,15 @@
 {
-  "name": "mentor-assesment",
+  "name": "wallet-peep",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
   "type": "module",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "build": "tsc",
+    "build": "tsc && node dist/src/main.js",
     "dev": "tsc & node dist/src/main.js",
-    "start": "node dist/src /main.js",
-    "postinstall": "npx papi add passetHub -w wss://testnet-passet-hub.polkadot.io"
+    "start": "node dist/src/main.js",
+    "postinstall": "pnpm papi add passetHub -w wss://testnet-passet-hub.polkadot.io"
   },
   "keywords": [],
   "author": "",
@@ -27,5 +27,8 @@
   "devDependencies": {
     "@types/express": "^5.0.3",
     "@types/node": "^24.7.2"
+  },
+  "engines": {
+    "node": ">=22.0 <23.0.0"
   }
 }
