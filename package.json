@@ -20,7 +20,7 @@
     "@polkadot-api/descriptors": "file:.papi/descriptors",
     "@polkadot/util-crypto": "^13.5.6",
     "dotenv": "^17.2.3",
-    "express": "^5.1.0",
+    "express": "^5.2.0",
     "polkadot-api": "^1.20.0",
     "telegraf": "^4.16.3"
   },
